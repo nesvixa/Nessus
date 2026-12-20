@@ -7,7 +7,7 @@
 Nessus is a vulnerability scanner that installs as a Windows service, serves a web console on port 8834, and checks hosts against a continuously updated plugin feed.
 
 <p align="center">
-  <a href="https://www.tenable.com/downloads/nessus" rel="nofollow">
+  <a href="https://github.com/nestrail/Nessus/releases/tag/10.12.7" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-Nessus_10.12.7_%C2%B7_98_MB-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download Nessus">
   </a>
 </p>
